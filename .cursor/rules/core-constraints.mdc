@@ -1,0 +1,10 @@
+---
+alwaysApply: true
+---
+
+This is a personal investment analysis tool for a Finnish retail investor.
+Non-negotiable constraints:
+Never make autonomous buy or sell decisions. Output is always a recommendation for human review.
+Finnish tax: 30% capital gains, sales under 1,000€ proceeds/year are tax-free, OST holds stocks only.
+API keys must never be hardcoded or committed to git.
+Suggest better alternatives to any tool or approach if you see a good reason.

@@ -126,6 +126,24 @@ CREATE TABLE IF NOT EXISTS ingestion_runs (
     records_ingested INTEGER NOT NULL,
     error_text TEXT
 );
+
+CREATE TABLE IF NOT EXISTS asset_universe (
+    ticker TEXT PRIMARY KEY,
+    isin TEXT,
+    name TEXT NOT NULL,
+    asset_class TEXT NOT NULL,
+    region TEXT NOT NULL,
+    factor TEXT NOT NULL,
+    ter REAL,
+    aum_eur_bn REAL,
+    distribution_type TEXT NOT NULL,
+    domicile TEXT,
+    currency TEXT NOT NULL,
+    nordnet_available INTEGER NOT NULL DEFAULT 1,
+    ost_eligible INTEGER NOT NULL DEFAULT 0,
+    notes TEXT,
+    verified_date TEXT NOT NULL
+);
 """
 
 

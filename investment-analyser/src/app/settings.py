@@ -18,7 +18,7 @@ class AppSettings(BaseSettings):
 
     fred_api_key: str = Field(default="")
     anthropic_api_key: str = Field(default="")
-    anthropic_model: str = Field(default="claude-sonnet-4-5")
+    anthropic_model: str = Field(default="claude-sonnet-4-6")
 
     monthly_budget_min_eur: int = 400
     monthly_budget_max_eur: int = 500

@@ -13,9 +13,12 @@ class AssetScore(BaseModel):
 class AllocationRow(BaseModel):
     asset_ticker: str
     amount_eur: float = Field(gt=0)
+    rationale: str = ""
 
 
 class RecommendationPayload(BaseModel):
+    portfolio_assessment: str = ""
+    strategic_observations: list[str] = []
     default_decision: Literal[
         "proceed_with_standing_dca",
         "consider_additional_discretionary_entry",

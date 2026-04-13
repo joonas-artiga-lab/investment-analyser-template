@@ -22,20 +22,17 @@ def _seed_assets_and_accounts(connection) -> None:
         INSERT OR IGNORE INTO assets (
             asset_id, ticker, isin, name, asset_type, currency, ter, aum, distribution_type, active
         ) VALUES
-            (1, 'PWR',  'US74762E1029', 'Quanta Services Inc',                                   'STOCK', 'USD', 0.50,  NULL, 'DIST', 1),
-            (2, 'QDVE', 'IE00B3WJKG14', 'iShares S&P 500 IT Sector UCITS ETF USD Acc',           'ETF',   'USD', 0.25,  NULL, 'ACC',  1),
-            (3, 'ASWC', 'IE000OJ5TQP4', 'HANetf Future of Defence UCITS ETF Acc',                'ETF',   'USD', 0.49,  NULL, 'ACC',  1),
-            (4, 'EUNK', 'IE00B4K48X80', 'iShares Core MSCI Europe UCITS ETF EUR Acc',            'ETF',   'EUR', 0.12,  NULL, 'ACC',  1),
-            (5, 'IQQH', 'IE00B1XNHC34', 'iShares Global Clean Energy Transition UCITS ETF Dist', 'ETF',   'USD', 0.65,  NULL, 'DIST', 1),
-            (6, 'ICGA', 'IE00BJ5JPG56', 'iShares MSCI China UCITS ETF USD Acc',                  'ETF',   'USD', 0.28,  NULL, 'ACC',  1);
+            (1, 'VWCE', 'IE00BK5BQT80', 'Vanguard FTSE All-World UCITS ETF Acc',        'ETF',   'EUR', 0.22, 18.0, 'ACC', 1),
+            (2, 'EUNK', 'IE00B4K48X80', 'iShares Core MSCI Europe UCITS ETF EUR Acc',   'ETF',   'EUR', 0.12, 8.0,  'ACC', 1),
+            (3, 'IWXU', 'IE00BD45KH83', 'iShares MSCI World ex USA UCITS ETF Acc',      'ETF',   'USD', 0.15, 4.0,  'ACC', 1);
         """
     )
     connection.execute(
         """
         INSERT OR IGNORE INTO brokers_accounts (account_id, broker_name, account_type, currency) VALUES
-            (1, 'Nordea',  'OST',     'EUR'),
-            (2, 'Nordea',  'taxable', 'EUR'),
-            (3, 'Nordnet', 'taxable', 'EUR');
+            (1, 'Broker1', 'OST',     'EUR'),
+            (2, 'Broker1', 'taxable', 'EUR'),
+            (3, 'Broker2', 'taxable', 'EUR');
         """
     )
     connection.commit()
